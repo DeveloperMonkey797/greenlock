@@ -16,6 +16,7 @@
 .backup-actions{display:flex;gap:16px}.replace-warning{margin-top:18px;padding:11px 12px;border-left:3px solid #b17825;background:#f4ecdb;color:#604b27;font-size:11px;line-height:1.5}.replace-check{display:flex;gap:9px;align-items:flex-start;margin:14px 0;color:#55616d;font-size:11px;line-height:1.5}.replace-check input{width:16px;height:16px;flex:none;margin:0;accent-color:var(--green)}#backupFile{height:auto;min-height:44px;padding:10px;font-size:11px}@media(max-width:600px){.backup-actions{gap:10px}.backup-actions .text-btn{font-size:9px}}
 
 .auth-restore{display:block;margin:18px auto 0;padding:6px;color:#59735f}
+.empty-icon img{display:block;width:48px;height:48px;margin:auto;object-fit:contain}
 
 /* Keep the full app reachable on compact phone screens and in standalone mode. */
 html{min-height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
