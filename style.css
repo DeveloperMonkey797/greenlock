@@ -16,3 +16,59 @@
 .backup-actions{display:flex;gap:16px}.replace-warning{margin-top:18px;padding:11px 12px;border-left:3px solid #b17825;background:#f4ecdb;color:#604b27;font-size:11px;line-height:1.5}.replace-check{display:flex;gap:9px;align-items:flex-start;margin:14px 0;color:#55616d;font-size:11px;line-height:1.5}.replace-check input{width:16px;height:16px;flex:none;margin:0;accent-color:var(--green)}#backupFile{height:auto;min-height:44px;padding:10px;font-size:11px}@media(max-width:600px){.backup-actions{gap:10px}.backup-actions .text-btn{font-size:9px}}
 
 .auth-restore{display:block;margin:18px auto 0;padding:6px;color:#59735f}
+
+/* Keep the full app reachable on compact phone screens and in standalone mode. */
+html{min-height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh;overflow-x:hidden}
+.shell{min-height:100vh;min-height:100dvh;padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 24px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+@media(max-width:600px){
+  .shell{padding:calc(14px + env(safe-area-inset-top)) 16px calc(22px + env(safe-area-inset-bottom))}
+  header{height:auto;min-height:44px;padding-bottom:12px;gap:10px}
+  .local{font-size:7px;letter-spacing:.45px;gap:5px}
+  .panel{margin:28px auto;padding:24px 20px}
+  .welcome{padding:24px 0 20px;gap:10px}
+  .welcome h1{font-size:clamp(30px,9vw,37px)}
+  .welcome .quiet{flex:none;padding:8px 10px}
+  .toolbar{gap:7px}
+  .toolbar .add{padding:0 10px;gap:6px;white-space:nowrap}
+  .folder-tools{flex-wrap:wrap;gap:8px;margin-top:-3px}
+  .folder-tools>span{flex:1 1 100%;}
+  .folder-tools select{min-width:70px;max-width:90px}
+  .entries{min-width:0}
+  .entry{min-width:0}
+  .entry-actions{flex:none}
+  footer{align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .backup-actions{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+  dialog{width:calc(100% - 20px);max-width:440px;padding:20px 18px;border-radius:12px}
+  dialog input:not([type=checkbox]):not([type=file]),dialog select{font-size:16px}
+  .form-actions{gap:12px;margin-top:20px}
+}
+
+/* Keep the full app reachable on compact phone screens and in standalone mode. */
+html{min-height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh;overflow-x:hidden}
+.shell{min-height:100vh;min-height:100dvh;padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom) - 24px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+@media(max-width:600px){
+  .shell{padding:calc(14px + env(safe-area-inset-top)) 16px calc(22px + env(safe-area-inset-bottom))}
+  header{height:auto;min-height:44px;padding-bottom:12px;gap:10px}
+  .local{font-size:7px;letter-spacing:.45px;gap:5px}
+  .panel{margin:28px auto;padding:24px 20px}
+  .welcome{padding:24px 0 20px;gap:10px}
+  .welcome h1{font-size:clamp(30px,9vw,37px)}
+  .welcome .quiet{flex:none;padding:8px 10px}
+  .toolbar{gap:7px}
+  .toolbar .add{padding:0 10px;gap:6px;white-space:nowrap}
+  .folder-tools{flex-wrap:wrap;gap:8px;margin-top:-3px}
+  .folder-tools>span{flex:1 1 100%}
+  .folder-tools select{min-width:70px;max-width:90px}
+  .entries{min-width:0}
+  .entry{min-width:0}
+  .entry-actions{flex:none}
+  footer{align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .backup-actions{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+  dialog{width:calc(100% - 20px);max-width:440px;padding:20px 18px;border-radius:12px}
+  dialog input:not([type=checkbox]):not([type=file]),dialog select{font-size:16px}
+  .form-actions{gap:12px;margin-top:20px}
+}
