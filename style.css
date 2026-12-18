@@ -80,3 +80,6 @@ dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - env(safe-area-inse
 @media(max-width:600px){
   .folders{flex-wrap:wrap;overflow:visible;padding-bottom:12px}
 }
+
+/* Make the account search icon clear and clickable. */
+.search{display:flex;align-items:center;height:44px;border:1px solid #a9b4bd;border-radius:8px;background:#fff;overflow:hidden;box-shadow:0 1px 3px #18233512}.search:focus-within{border-color:#426f4b;box-shadow:0 0 0 3px #426f4b26}.search input{height:42px;min-width:0;flex:1;border:0;border-radius:0;padding:0 12px;box-shadow:none!important}.search input:focus{border:0;box-shadow:none!important}.search button{width:48px;height:42px;flex:none;display:grid;place-items:center;border:0;border-left:1px solid #315b39;background:#426f4b;color:#fff;cursor:pointer}.search button:hover,.search button:focus-visible{background:#315b39;outline:3px solid #426f4b35;outline-offset:-3px}.search button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
