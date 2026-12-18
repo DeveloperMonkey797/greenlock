@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#101b2d"><meta name="description" content="A private, on-device password vault"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Keynest">
+  <meta name="theme-color" content="#34724b"><meta name="description" content="Greenlock — your private, on-device password vault"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Greenlock">
   <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon.svg">
   <link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
-  <title>Keynest — private password vault</title>
+  <title>Greenlock — private password vault</title>
 </head>
 <body>
   <main class="shell">
-    <header><div class="brand"><span class="mark">✳</span><span>keynest</span></div><div class="local"><i></i> PRIVATE ON THIS DEVICE</div></header>
+    <header><div class="brand"><img class="mark" src="icon.svg" alt=""><span>Greenlock</span></div><div class="local"><i></i> PRIVATE ON THIS DEVICE</div></header>
     <section id="setup" class="panel auth hidden">
       <div class="eyebrow">YOUR PERSONAL VAULT</div><h1>Create your vault</h1><p class="muted">Choose a strong master password. Your logins are encrypted on this device and never sent to a server.</p>
       <form id="createForm"><label for="newMaster">Master password</label><input id="newMaster" type="password" minlength="10" autocomplete="new-password" required placeholder="At least 10 characters"><label for="confirmMaster">Confirm password</label><input id="confirmMaster" type="password" minlength="10" required autocomplete="new-password"><button class="primary">Create private vault <span>→</span></button></form>
