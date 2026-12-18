@@ -17,6 +17,8 @@
 
 .auth-restore{display:block;margin:18px auto 0;padding:6px;color:#59735f}
 .empty-icon img{display:block;width:48px;height:48px;margin:auto;object-fit:contain}
+textarea{font:inherit;width:100%;min-height:84px;border:1px solid #e1e5e9;border-radius:7px;padding:10px 12px;color:var(--ink);outline:none;background:#fff;resize:vertical}
+textarea:focus{border-color:#819c88;box-shadow:0 0 0 3px #6e92721c}
 
 /* Keep the full app reachable on compact phone screens and in standalone mode. */
 html{min-height:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -42,7 +44,7 @@ dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - env(safe-area-inse
   footer{align-items:flex-start;gap:12px;flex-wrap:wrap}
   .backup-actions{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
   dialog{width:calc(100% - 20px);max-width:440px;padding:20px 18px;border-radius:12px}
-  dialog input:not([type=checkbox]):not([type=file]),dialog select{font-size:16px}
+  dialog input:not([type=checkbox]):not([type=file]),dialog select,dialog textarea{font-size:16px}
   .form-actions{gap:12px;margin-top:20px}
 }
 
