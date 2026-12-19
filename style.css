@@ -87,3 +87,8 @@ dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - env(safe-area-inse
 /* Keep New folder visible as the folder list grows on desktop and mobile. */
 .folders{flex-wrap:wrap;overflow:visible;min-width:0}
 .folder-add{order:-1;flex:none}
+
+/* Constrain folder chips to the available app width on desktop and mobile. */
+.folders{display:flex;flex-flow:row wrap;align-content:flex-start;align-items:center;justify-content:flex-start;gap:7px;width:100%;max-width:100%;min-width:0;overflow-x:hidden;overflow-y:visible;padding:0 0 18px}
+.folder-chip,.folder-add{flex:0 0 auto}
+.folder-add{order:-1}
