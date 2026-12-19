@@ -92,3 +92,10 @@ dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - env(safe-area-inse
 .folders{display:flex;flex-flow:row wrap;align-content:flex-start;align-items:center;justify-content:flex-start;gap:7px;width:100%;max-width:100%;min-width:0;overflow-x:hidden;overflow-y:visible;padding:0 0 18px}
 .folder-chip,.folder-add{flex:0 0 auto}
 .folder-add{order:-1}
+
+/* Align mobile folder columns with the Add login button edge. */
+@media(max-width:600px){
+  .folders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:100%;max-width:100%;padding-bottom:12px}
+  .folder-chip,.folder-add{width:100%;min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;padding:8px 5px;text-align:center}
+  .folder-chip span{margin-left:3px}
+}
