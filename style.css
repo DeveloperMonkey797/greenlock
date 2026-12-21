@@ -99,3 +99,8 @@ dialog{max-height:calc(100vh - 24px);max-height:calc(100dvh - env(safe-area-inse
   .folder-chip,.folder-add{width:100%;min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;padding:8px 5px;text-align:center}
   .folder-chip span{margin-left:3px}
 }
+
+/* Sienna Pink (Pink Lemonade) */
+.folder-chip.color-sienna-pink{background:#f5bfc8;color:#522b35;border-color:#df9eaa}
+.entry.color-sienna-pink{border-left-color:#c87888}
+.entry.color-sienna-pink .favicon{background:#f5bfc8;color:#522b35}
